@@ -15,18 +15,21 @@
         └── 📁features
             └── 📁auth
                 └── 📁components
+                └── 📁hooks
                 └── 📁services
                 └── 📁store
                 └── 📁types
                 ├── index.ts
             └── 📁clients
                 └── 📁components
+                └── 📁hooks
                 └── 📁services
                 └── 📁store
                 └── 📁types
                 ├── index.ts
             └── 📁dashboard
                 └── 📁components
+                └── 📁hooks
                 └── 📁services
                 └── 📁store
                 └── 📁types
@@ -34,11 +37,11 @@
         └── 📁helpers
             ├── index.ts
         └── 📁layouts
-            ├── MainLayout.ts
+            ├── MainLayout.tsx
         └── 📁pages
             ├── index.ts
         └── 📁routes
-            ├── AppRouter.ts
+            ├── AppRouter.tsx
         └── 📁services
             ├── index.ts
         └── 📁types
@@ -47,6 +50,7 @@
         ├── App.tsx
         ├── index.css
         ├── main.tsx
+    ├── .env
     ├── .gitignore
     ├── eslint.config.js
     ├── index.html
@@ -57,5 +61,6 @@
     ├── tsconfig.json
     ├── tsconfig.node.json
     ├── vercel.json
-    └── vite.config.ts
+    ├── vite.config.ts
+    └── work-tree.md
 ```
