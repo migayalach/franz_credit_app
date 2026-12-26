@@ -8,8 +8,6 @@
             ├── hero.png
             ├── react.svg
             ├── vite.svg
-        └── 📁components
-            ├── index.ts
         └── 📁config
             ├── constants.ts
         └── 📁features
@@ -26,11 +24,26 @@
                     ├── clientService.ts
                 └── 📁types
                     ├── clients.ts
-                ├── index.ts
             └── 📁dashboard
                 ├── index.ts
             └── 📁porcents
+                └── 📁components
+                    ├── PorcentDelete.tsx
+                    ├── PorcentForm.tsx
+                    ├── PorcentModal.tsx
+                    ├── PorcentTable.tsx
+                └── 📁services
+                    ├── porcentsService.ts
+                ├── types.ts
             └── 📁states
+                └── 📁components
+                    ├── StateDelete.tsx
+                    ├── StateForm.tsx
+                    ├── StateModal.tsx
+                    ├── StateTable.tsx
+                └── 📁services
+                    ├── stateService.ts
+                ├── types.ts
         └── 📁helpers
             ├── index.ts
         └── 📁layouts
