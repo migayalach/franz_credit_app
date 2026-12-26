@@ -1,9 +1,27 @@
-import React from 'react'
+import { useState } from "react";
 
-function ClientFilters() {
-  return (
-    <div>ClientFilters</div>
-  )
+interface IClientFiltersProps {
+  onSearch: (search: string) => void;
 }
 
-export default ClientFilters
+function ClientFilters({ onSearch }: IClientFiltersProps) {
+  const [search, setSearch] = useState("");
+
+  const handleChange = (value: string) => {
+    setSearch(value);
+    onSearch(value.trim());
+  };
+
+  return (
+    <div>
+      <input
+        type="text"
+        placeholder="Buscar por CI, nombre o apellido..."
+        value={search}
+        onChange={(e) => handleChange(e.target.value)}
+      />
+    </div>
+  );
+}
+
+export default ClientFilters;
