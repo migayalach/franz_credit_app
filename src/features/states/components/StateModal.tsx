@@ -1,9 +1,25 @@
-import React from 'react'
+import type { ReactNode } from "react";
 
-function StateModal() {
-  return (
-    <div>StateModal</div>
-  )
+interface IStateModalProps {
+  title: string;
+  children: ReactNode;
+  onClose: () => void;
 }
 
-export default StateModal
+function StateModal({ title, children, onClose }: IStateModalProps) {
+  return (
+    <div>
+      <div>
+        <h2>{title}</h2>
+
+        <button type="button" onClick={onClose}>
+          Cerrar
+        </button>
+      </div>
+
+      {children}
+    </div>
+  );
+}
+
+export default StateModal;
