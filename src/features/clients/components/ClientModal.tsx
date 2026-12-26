@@ -1,9 +1,29 @@
-import React from 'react'
+import type { ReactNode } from "react";
 
-function ClientModal() {
-  return (
-    <div>ClientModal</div>
-  )
+interface IClientModalProps {
+  title: string;
+  children: ReactNode;
+  onClose: () => void;
 }
 
-export default ClientModal
+function ClientModal({
+  title,
+  children,
+  onClose,
+}: IClientModalProps) {
+  return (
+    <div>
+      <div>
+        <h2>{title}</h2>
+
+        <button type="button" onClick={onClose}>
+          Cerrar
+        </button>
+      </div>
+
+      {children}
+    </div>
+  );
+}
+
+export default ClientModal;
