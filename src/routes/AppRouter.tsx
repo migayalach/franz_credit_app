@@ -1,12 +1,14 @@
 import { BrowserRouter, Routes, Route } from "react-router-dom";
-import { Clients } from "../pages";
+import { Clients, Percentages, States } from "../pages";
 
 export default function AppRouter() {
   return (
     <BrowserRouter>
       <Routes>
         {/* Acceso público */}
-        <Route path="/clients" element={<Clients />} />
+        <Route path="/clientes" element={<Clients />} />
+        <Route path="/porcentajes" element={<Percentages />} />
+        <Route path="/estados" element={<States />} />
       </Routes>
     </BrowserRouter>
   );
