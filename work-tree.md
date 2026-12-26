@@ -14,42 +14,41 @@
             ├── constants.ts
         └── 📁features
             └── 📁auth
-                └── 📁components
-                └── 📁hooks
-                └── 📁services
-                └── 📁store
-                └── 📁types
                 ├── index.ts
             └── 📁clients
                 └── 📁components
-                └── 📁hooks
+                    ├── ClientDelete.tsx
+                    ├── ClientFilters.tsx
+                    ├── ClientForm.tsx
+                    ├── ClientModal.tsx
+                    ├── ClientTable.tsx
                 └── 📁services
-                └── 📁store
+                    ├── clientService.ts
                 └── 📁types
+                    ├── clients.ts
                 ├── index.ts
             └── 📁dashboard
-                └── 📁components
-                └── 📁hooks
-                └── 📁services
-                └── 📁store
-                └── 📁types
                 ├── index.ts
+            └── 📁porcents
+            └── 📁states
         └── 📁helpers
             ├── index.ts
         └── 📁layouts
             ├── MainLayout.tsx
         └── 📁pages
+            ├── Clients.tsx
             ├── index.ts
         └── 📁routes
             ├── AppRouter.tsx
         └── 📁services
             ├── index.ts
-        └── 📁types
-            ├── index.ts
+            ├── supabase.ts
         ├── App.css
         ├── App.tsx
         ├── index.css
         ├── main.tsx
+        ├── vite-env.d.ts
+    └── 📁supabase
     ├── .env
     ├── .gitignore
     ├── eslint.config.js
