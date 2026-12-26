@@ -1,11 +1,5 @@
 import { supabase } from "../../../services/supabase";
-
-export interface IPercent {
-  id: number;
-  percent: number;
-}
-
-export type ICreatePercent = Omit<IPercent, "id">;
+import type { IPercent, ICreatePercent } from "../types";
 
 // GET ALL PERCENTS
 export const getPercents = async (): Promise<IPercent[]> => {
@@ -66,10 +60,7 @@ export const updatePercent = async (
 
 // DELETE PERCENT
 export const deletePercent = async (id: number): Promise<void> => {
-  const { error } = await supabase
-    .from("percents")
-    .delete()
-    .eq("id", id);
+  const { error } = await supabase.from("percents").delete().eq("id", id);
 
   if (error) throw error;
 };
