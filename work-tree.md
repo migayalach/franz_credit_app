@@ -26,14 +26,14 @@
                     ├── clients.ts
             └── 📁dashboard
                 ├── index.ts
-            └── 📁porcents
+            └── 📁percentages
                 └── 📁components
-                    ├── PorcentDelete.tsx
-                    ├── PorcentForm.tsx
-                    ├── PorcentModal.tsx
-                    ├── PorcentTable.tsx
+                    ├── PercentageDelete.tsx
+                    ├── PercentageForm.tsx
+                    ├── PercentageModal.tsx
+                    ├── PercentageTable.tsx
                 └── 📁services
-                    ├── porcentsService.ts
+                    ├── percentageService.ts
                 ├── types.ts
             └── 📁states
                 └── 📁components
@@ -51,6 +51,8 @@
         └── 📁pages
             ├── Clients.tsx
             ├── index.ts
+            ├── Percentages.tsx
+            ├── States.tsx
         └── 📁routes
             ├── AppRouter.tsx
         └── 📁services
